@@ -20,16 +20,16 @@
 1. The system shall allow course creators to specify grade range for the classification 
     so that letter grade can be automatically calculated for course members.
     1. The system calculates the equivalent letter grade of members' grade when a course is terminated.
-        1. The system shall allow course creators to modify letter grades after they are automatically calculated by The system.
+        1. The system shall allow course creators to modify letter grades after they are automatically calculated by the system.
 1. The system shall allow creating learning paths which include multiple courses.
     1. The system shall award who completes the learning path with a digital certificate.
         1. The system shall provide a URL for received certificates 
             so that certificate owners may share as a referral.
-1. The users shall accept the terms and conditions to register The system.
-1. The system shall have The system admins.
-    1. The system admins shall be able to list all courses in The system.
-    1. The system shall notify The system admins when a new course is created.
+1. The users shall accept the terms and conditions to register the system.
+1. The system shall have the system admins.
+    1. The system admins shall be able to list all courses in the system.
+    1. The system shall notify the system admins when a new course is created.
     1. The system admins shall be able to view a course's content without joining.
     1. The system admins shall be able to ban a course.
     1. The system admins shall be able to ban a user.
-1. The users shall able to report a user to The system admins.
+1. The users shall able to report a user to the system admins.
